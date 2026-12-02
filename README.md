@@ -1,7 +1,8 @@
 # Ember Coast Grand Prix
 
-[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000/anthony-orji/racing-game/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000/anthony-orji/racing-game/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/TonyWanders/racing-game/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/TonyWanders/racing-game/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A complete, original top-down racing game that plays offline in a desktop browser from its own files. Three laps around a sunset coastline, four cars on the grid, hairpins that reward braking early and a drift that reads in the tyre smoke.
 
